@@ -216,8 +216,8 @@ function showResults() {
   document.getElementById("quizView").classList.add("hidden");
   document.getElementById("resultsView").classList.remove("hidden");
 
-  const phone = localStorage.getItem("quiz_phone") || "76300047";
-  document.getElementById("resultUser").textContent = `مدرسة نحلة لتعليم قيادة السيارات — ${phone}`;
+  const phone = localStorage.getItem("quiz_phone") || "70774050 - 71960705";
+  document.getElementById("resultUser").textContent = `On Road Driving School — ${phone}`;
 
   const passed = quiz.score >= 24;
 
@@ -323,9 +323,9 @@ if (backBtn) {
   });
 }
 
-  const phone = localStorage.getItem("quiz_phone") || "76300047";
+  const phone = localStorage.getItem("quiz_phone") || "70774050 - 71960705";
 
-  document.getElementById("userName").textContent = "مدرسة نحلة لتعليم قيادة السيارات";
+  document.getElementById("userName").textContent = "On Road Driving School";
   document.getElementById("userPhone").textContent = phone;
 
   applyLangUI();
